@@ -1,0 +1,16 @@
+﻿attack,class,num_samples,clean_acc,adv_acc,attack_success_rate,eps,defense,alpha,steps
+fgsm,Folding_Knife,1,0.0,0.0,0.0,0.01,none,,
+fgsm,Multi-tool_Knife,0,0.0,0.0,0.0,0.01,none,,
+fgsm,Scissor,0,0.0,0.0,0.0,0.01,none,,
+fgsm,Straight_Knife,100,1.0,1.0,0.0,0.01,none,,
+fgsm,Utility_Knife,0,0.0,0.0,0.0,0.01,none,,
+pgd,Folding_Knife,1,0.0,0.0,0.0,0.01,none,0.002,20.0
+pgd,Multi-tool_Knife,0,0.0,0.0,0.0,0.01,none,0.002,20.0
+pgd,Scissor,0,0.0,0.0,0.0,0.01,none,0.002,20.0
+pgd,Straight_Knife,100,1.0,0.66,0.34,0.01,none,0.002,20.0
+pgd,Utility_Knife,0,0.0,0.0,0.0,0.01,none,0.002,20.0
+pgd,Folding_Knife,1,0.0,0.0,0.0,0.02,none,0.002,20.0
+pgd,Multi-tool_Knife,0,0.0,0.0,0.0,0.02,none,0.002,20.0
+pgd,Scissor,0,0.0,0.0,0.0,0.02,none,0.002,20.0
+pgd,Straight_Knife,100,1.0,0.04,0.96,0.02,none,0.002,20.0
+pgd,Utility_Knife,0,0.0,0.0,0.0,0.02,none,0.002,20.0

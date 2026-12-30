@@ -1,0 +1,13 @@
+{
+  "mode": "expanded_roi",
+  "shape": "box",
+  "material": "organic_plastic",
+  "num_objects": 1,
+  "steps": 40,
+  "eot_samples": 4,
+  "num_restarts": 2,
+  "total_samples": 48,
+  "clean_detection_or_acc": 0.7292,
+  "overall_fooling_rate": 0.875,
+  "effective_asr_on_clean_valid": 0.8286
+}

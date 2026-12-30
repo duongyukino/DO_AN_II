@@ -1,0 +1,13 @@
+phase,short,method,clean_map50,clean_precision,clean_recall,static_adv_map50,static_asr,adaptive_adv_map50,adaptive_asr,disagree_clean,disagree_static,disagree_adaptive,disagree_auroc,disagree_auroc_adaptive,white_bleed_pct,fps
+Baseline,Baseline: YOLOv8s,Baseline: YOLOv8s (Spatial Only),91.14,90.38,94.0,80.19,10.2,80.19,10.2,0.0,0.0,,,,0.0,59.05
+Phase 1,A1: WBF (V8+RT),Defense A1: WBF (YOLOv8s + RT-DETR-L),96.36,96.08,98.0,91.68,8.0,93.29,8.0,0.188,0.277,0.311,0.68,0.687,0.0,13.14
+Phase 1,A2: WBF (3-Arch),Defense A2: WBF (YOLOv8s + FasterRCNN + RT-DETR-L),95.61,90.57,96.0,90.1,4.0,91.38,4.0,0.487,0.749,0.632,0.815,0.685,0.0,4.9
+Phase 1,B: OR (3-Arch),Defense B: OR-rule (YOLOv8s + FasterRCNN + RT-DETR-L),91.3,51.58,98.0,71.5,4.0,79.22,2.0,0.489,0.749,0.632,0.815,0.685,0.0,4.93
+Phase 2,C1: MV-WBF,Defense C1: Multi-View WBF (Spatial+Wavelet+Log),92.59,94.0,94.0,88.45,16.33,89.83,14.29,0.207,0.297,0.308,0.634,0.644,0.0,19.67
+Phase 2,C2: MV-OR,Defense C2: Multi-View OR (Spatial+Wavelet+Log),89.67,69.57,96.0,85.94,4.0,87.01,4.0,0.207,0.304,0.317,0.65,0.663,0.0,19.63
+Phase 3,T1a: W-WBF (V8+RT),"T1a: Weighted-WBF (V8+RT, w=1.0/1.5)",96.73,98.0,98.0,92.59,8.0,96.13,6.0,0.188,0.277,0.25,0.68,0.614,0.0,13.17
+Phase 3,T1b: Cal-OR (V8+RT),"T1b: Calibrated OR (V8+RT, s=0.95/1.0)",97.27,89.09,98.0,93.15,8.0,96.63,0.0,0.212,0.296,0.266,0.684,0.616,0.0,13.2
+Phase 3,T2a: MV W-WBF,T2a: Weighted-WBF Multi-View (1.5/1.0/0.6),93.45,90.38,94.0,89.34,10.2,88.23,8.16,0.207,0.296,0.346,0.634,0.698,0.0,19.62
+Phase 3,T2b: MV Cal-OR,T2b: Calibrated OR Multi-View (1.0/0.80/0.65),93.01,80.0,96.0,85.97,4.0,86.68,6.0,0.31,0.317,0.344,0.522,0.624,0.0,19.65
+Phase 3,T3a: Hybrid W-WBF,"T3a: Hybrid Weighted-WBF (V8+Wav+RT, 1.0/0.7/1.5)",96.36,96.08,98.0,91.76,8.0,93.62,4.0,0.253,0.355,0.371,0.663,0.705,0.0,10.74
+Phase 3,T3b: Hybrid Cal-OR,"T3b: Hybrid Calibrated OR (V8+Wav+RT, 0.95/0.80/1.0)",97.27,84.48,98.0,92.86,6.0,92.45,0.0,0.341,0.404,0.403,0.635,0.657,0.0,10.75

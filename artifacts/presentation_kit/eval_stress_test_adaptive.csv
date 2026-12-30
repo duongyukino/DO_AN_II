@@ -1,0 +1,10 @@
+scenario,shape,steps,restarts,method,clean_map50,adaptive_map50,adaptive_asr,mean_area_pct,white_bleed_pct
+Wire-Std (25s x 1r),bezier_wire,25,1,Baseline: YOLOv8s,88.77,78.19,10.0,0.66,0.0
+Wire-Std (25s x 1r),bezier_wire,25,1,T1b: Cal-OR (V8+RT),94.76,87.46,3.33,0.72,0.0
+Wire-Std (25s x 1r),bezier_wire,25,1,T3b: Hybrid Cal-OR,94.76,88.19,3.33,0.74,0.0
+Wire-Strong (50s x 2r),bezier_wire,50,2,Baseline: YOLOv8s,88.77,66.11,26.67,0.7,0.0
+Wire-Strong (50s x 2r),bezier_wire,50,2,T1b: Cal-OR (V8+RT),94.76,85.69,3.33,0.76,0.0
+Wire-Strong (50s x 2r),bezier_wire,50,2,T3b: Hybrid Cal-OR,94.76,79.28,6.67,0.84,0.0
+Stick-CrossShape (25s x 1r),stick,25,1,Baseline: YOLOv8s,88.77,83.29,3.33,0.64,0.0
+Stick-CrossShape (25s x 1r),stick,25,1,T1b: Cal-OR (V8+RT),94.76,87.02,0.0,0.66,0.0
+Stick-CrossShape (25s x 1r),stick,25,1,T3b: Hybrid Cal-OR,94.76,87.38,3.33,0.7,0.0

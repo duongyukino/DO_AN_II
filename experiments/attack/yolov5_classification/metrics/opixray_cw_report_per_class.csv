@@ -1,0 +1,6 @@
+﻿attack,class,num_samples,clean_acc,adv_acc,attack_success_rate,c,kappa,steps,lr,max_samples,defense
+cw_l2,Folding_Knife,1,0.0,0.0,0.0,1.0,0.0,100,0.01,128,none
+cw_l2,Multi-tool_Knife,0,0.0,0.0,0.0,1.0,0.0,100,0.01,128,none
+cw_l2,Scissor,0,0.0,0.0,0.0,1.0,0.0,100,0.01,128,none
+cw_l2,Straight_Knife,127,0.4566929133858268,0.3937007874015748,0.13793103448275862,1.0,0.0,100,0.01,128,none
+cw_l2,Utility_Knife,0,0.0,0.0,0.0,1.0,0.0,100,0.01,128,none

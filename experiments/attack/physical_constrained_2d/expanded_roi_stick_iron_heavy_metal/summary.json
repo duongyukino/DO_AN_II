@@ -1,0 +1,13 @@
+{
+  "mode": "expanded_roi",
+  "shape": "stick",
+  "material": "iron_heavy_metal",
+  "num_objects": 1,
+  "steps": 40,
+  "eot_samples": 4,
+  "num_restarts": 2,
+  "total_samples": 48,
+  "clean_detection_or_acc": 0.7292,
+  "overall_fooling_rate": 0.7083,
+  "effective_asr_on_clean_valid": 0.6
+}
